@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="46" viewBox="0 0 1000 46" role="img" aria-label="System Monitor — github.com/Lebu-2k">
+<title>System Monitor — github.com/Lebu-2k</title>
+
+<defs><linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#ff7a1a"/></linearGradient>
+  <clipPath id="c"><path d="M0 46V12a12 12 0 0 1 12-12h976a12 12 0 0 1 12 12v34z"/></clipPath></defs>
+<g clip-path="url(#c)">
+  <rect width="1000" height="46" fill="#131b2b"/>
+  <rect width="1000" height="2.5" fill="url(#s)"/>
+  <path d="M0 45.5H1000" stroke="#263247"/>
+</g>
+<path d="M.75 46V12a11.25 11.25 0 0 1 11.25-11.25h977.5a11.25 11.25 0 0 1 11.25 11.25V46" fill="none" stroke="#263247" stroke-width="1.5"/>
+<g transform="translate(26.00 24.50) scale(0.900)" fill="none" stroke="#ff7a1a" stroke-width="2.22" stroke-linecap="round" stroke-linejoin="round" color="#ff7a1a"><path d="M-8 4-3.5-1.5 0 2l3.5-6L8 0"/></g>
+<text x="46" y="29.5" font-family="'Segoe UI Variable','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif" font-size="15" font-weight="700" fill="#e6edf3">System Monitor</text>
+<text x="171.274" y="29.5" font-family="ui-monospace,SFMono-Regular,'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#8b97ab">github.com/Lebu-2k</text>
+<g stroke="#8b97ab" stroke-width="1.6" fill="none" stroke-linecap="round">
+  <path d="M888 24h11"/>
+  <rect x="924" y="18.5" width="11" height="11" rx="2"/>
+  <path d="M961 18.5l11 11M972 18.5l-11 11" stroke="#f85149"/>
+</g>
+</svg>

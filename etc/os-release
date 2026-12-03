@@ -1,0 +1,14 @@
+NAME="LabibOS"
+VERSION="1.0 (Undercut)"
+ID=labibos
+VERSION_ID="1.0"
+VERSION_CODENAME=undercut
+PRETTY_NAME="LabibOS 1.0 (Undercut)"
+ANSI_COLOR="0;36"
+HOME_URL="https://github.com/Lebu-2k"
+DOCUMENTATION_URL="https://github.com/Lebu-2k/Lebu-2k/blob/main/tools/README.md"
+MAINTAINER="Farhan Labib"
+BUILD_SITE="Department of CSE, BUET"
+UPTIME_SINCE=2023
+# Codename: an undercut is pitting a lap early to gain time on fresh tyres.
+# The logo is an L whose foot turns into a wave: dheu (ঢেউ), Bengali for wave.

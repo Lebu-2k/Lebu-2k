@@ -1,0 +1,47 @@
+name: System Monitor
+
+# Refreshes assets/generated/system-monitor.svg and the table in
+# apps/system-monitor.md from public GitHub data. No third-party actions
+# or packages: Python standard library only.
+
+on:
+  schedule:
+    - cron: "17 3 * * *" # daily, 03:17 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - tools/system_monitor.py
+      - .github/workflows/system-monitor.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: system-monitor
+  cancel-in-progress: true
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Read sensors
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          MONITOR_LOGIN: ${{ github.repository_owner }}
+        run: python3 tools/system_monitor.py
+
+      - name: Commit if readings changed
+        run: |
+          # Ignore the "synced <date>" lines so an unchanged day makes no commit.
+          if git diff --quiet -I 'synced|Last sync' -- assets/generated apps/system-monitor.md; then
+            echo "No change in readings."
+            exit 0
+          fi
+          git config user.name  "labibos-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/generated/system-monitor.svg apps/system-monitor.md
+          git commit -m "system-monitor: refresh readings"
+          git push

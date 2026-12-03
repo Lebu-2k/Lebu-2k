@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="116" height="40" viewBox="0 0 116 40" role="img" aria-label="Contact">
+<title>Contact</title>
+
+<rect x=".75" y=".75" width="114.5" height="38.5" rx="11" fill="#0d1320" stroke="#263247" stroke-width="1.5"/>
+  <g transform="translate(23.00 20.00) scale(0.900)" fill="none" stroke="#60a5fa" stroke-width="2.22" stroke-linecap="round" stroke-linejoin="round" color="#60a5fa"><rect x="-8" y="-5.5" width="16" height="11" rx="2"/><path d="M-7.5-4.5 0 1l7.5-5.5"/></g>
+  <text x="42" y="25" font-family="'Segoe UI Variable','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif" font-size="13.5" font-weight="600" fill="#e6edf3">Contact</text>
+</svg>

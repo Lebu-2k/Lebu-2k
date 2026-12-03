@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="412" viewBox="0 0 1000 412" role="img" aria-label="System Monitor: GitHub activity for Lebu-2k">
+<title>System Monitor: GitHub activity for Lebu-2k</title>
+<defs><linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2dd4bf" stop-opacity=".32"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></linearGradient></defs>
+<rect x=".5" y=".5" width="999" height="411" rx="14" fill="#0d1320" stroke="#263247"/>
+<rect x="20.0" y="20" width="150.0" height="80" rx="12" fill="#131b2b" stroke="#263247"/>
+<text x="34.0" y="46" font-family="'Segoe UI Variable','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif" font-size="12" fill="#8b97ab">Contributions (1y)</text>
+<text x="34.0" y="83" font-family="'Segoe UI Variable','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif" font-size="27" font-weight="650" fill="#e6edf3">—</text>
+<rect x="182.0" y="20" width="150.0" height="80" rx="12" fill="#131b2b" stroke="#263247"/>
+<text x="196.0" y="46" font-family="'Segoe UI Variable','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif" font-size="12" fill="#8b97ab">Current streak</text>
+<text x="196.0" y="83" font-family="'Segoe UI Variable','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif" font-size="27" font-weight="650" fill="#e6edf3">—</text>
+<rect x="344.0" y="20" width="150.0" height="80" rx="12" fill="#131b2b" stroke="#263247"/>
+<text x="358.0" y="46" font-family="'Segoe UI Variable','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif" font-size="12" fill="#8b97ab">Longest streak (1y)</text>
+<text x="358.0" y="83" font-family="'Segoe UI Variable','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif" font-size="27" font-weight="650" fill="#e6edf3">—</text>
+<rect x="506.0" y="20" width="150.0" height="80" rx="12" fill="#131b2b" stroke="#263247"/>
+<text x="520.0" y="46" font-family="'Segoe UI Variable','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif" font-size="12" fill="#8b97ab">Public repositories</text>
+<text x="520.0" y="83" font-family="'Segoe UI Variable','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif" font-size="27" font-weight="650" fill="#e6edf3">—</text>
+<rect x="668.0" y="20" width="150.0" height="80" rx="12" fill="#131b2b" stroke="#263247"/>
+<text x="682.0" y="46" font-family="'Segoe UI Variable','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif" font-size="12" fill="#8b97ab">Stars earned</text>
+<text x="682.0" y="83" font-family="'Segoe UI Variable','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif" font-size="27" font-weight="650" fill="#e6edf3">—</text>
+<rect x="830.0" y="20" width="150.0" height="80" rx="12" fill="#131b2b" stroke="#263247"/>
+<text x="844.0" y="46" font-family="'Segoe UI Variable','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif" font-size="12" fill="#8b97ab">Followers</text>
+<text x="844.0" y="83" font-family="'Segoe UI Variable','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif" font-size="27" font-weight="650" fill="#e6edf3">—</text>
+<rect x="20" y="116" width="620" height="266" rx="12" fill="#131b2b" stroke="#263247"/>
+<text x="38" y="146" font-family="'Segoe UI Variable','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Contribution activity</text>
+<text x="622" y="146" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#8b97ab">weekly total · past 52 weeks</text>
+<path d="M72 172.0H618" stroke="#1c2638"/>
+<path d="M72 228.7H618" stroke="#1c2638"/>
+<path d="M72 285.3H618" stroke="#1c2638"/>
+<path d="M72 342.0H618" stroke="#1c2638"/>
+<text x="345.0" y="253.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#8b97ab">sensor offline — awaiting first sync</text>
+<text x="345.0" y="277.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#56627a">run the “System Monitor” workflow in the Actions tab</text>
+<rect x="656" y="116" width="324" height="266" rx="12" fill="#131b2b" stroke="#263247"/>
+<text x="674" y="146" font-family="'Segoe UI Variable','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Languages</text>
+<text x="962" y="146" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#8b97ab">share of code</text>
+<rect x="674" y="168" width="288" height="8" rx="4" fill="#1c2638"/>
+<text x="818.0" y="266" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#56627a">no data yet</text>
+<text x="980" y="404" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#56627a">not synced yet · public activity only · source: GitHub GraphQL API</text>
+<text x="20" y="404" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#56627a">user: Lebu-2k</text>
+</svg>
