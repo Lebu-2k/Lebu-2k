@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="30" viewBox="0 0 1000 30" role="img" aria-label="window status bar">
+<title>window status bar</title>
+
+<clipPath id="c"><path d="M0 0H1000V18a12 12 0 0 1-12 12H12a12 12 0 0 1-12-12z"/></clipPath>
+<g clip-path="url(#c)"><rect width="1000" height="30" fill="#0d1320"/></g>
+<path d="M.75 0V18a11.25 11.25 0 0 0 11.25 11.25H988a11.25 11.25 0 0 0 11.25-11.25V0" fill="none" stroke="#263247" stroke-width="1.5"/>
+<path d="M0 .75H1000" stroke="#263247" stroke-width="1.5"/>
+<circle cx="22" cy="15.5" r="3.5" fill="#3fb950"/>
+<text x="34" y="20" font-family="ui-monospace,SFMono-Regular,'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#8b97ab">ready</text>
+<text x="980" y="20" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#56627a">LabibOS 1.0</text>
+</svg>

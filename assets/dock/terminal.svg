@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="124" height="40" viewBox="0 0 124 40" role="img" aria-label="Terminal">
+<title>Terminal</title>
+
+<rect x=".75" y=".75" width="122.5" height="38.5" rx="11" fill="#0d1320" stroke="#263247" stroke-width="1.5"/>
+  <g transform="translate(23.00 20.00) scale(0.900)" fill="none" stroke="#2dd4bf" stroke-width="2.22" stroke-linecap="round" stroke-linejoin="round" color="#2dd4bf"><path d="M-7-4.5-2.5 0-7 4.5M0 5.5h7"/></g>
+  <text x="42" y="25" font-family="'Segoe UI Variable','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif" font-size="13.5" font-weight="600" fill="#e6edf3">Terminal</text>
+</svg>

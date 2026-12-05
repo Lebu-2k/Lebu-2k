@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="LabibOS logo">
+<title>LabibOS logo</title>
+
+<g transform="translate(0 0) scale(1.0000)">
+  <defs><linearGradient id="lgg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#ff7a1a"/></linearGradient></defs>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="16" fill="#0d1320" stroke="url(#lgg)" stroke-width="3"/>
+  <path d="M20 14v31h6c3.5 0 4.5-5 8-5s4.5 5 8 5 4.5-5 8-5" fill="none" stroke="url(#lgg)"
+        stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="118" viewBox="0 0 120 118" role="img" aria-label="About Me">
+<title>About Me</title>
+
+<rect x=".75" y=".75" width="118.5" height="116.5" rx="16" fill="#0d1320" stroke="#263247" stroke-width="1.5"/>
+  <defs><linearGradient id="aboutf" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#14b8a6"/></linearGradient></defs>
+  <path d="M30.0 22a5 5 0 0 1 5-5h15l6 6h29a5 5 0 0 1 5 5v6H30.0z" fill="#0f766e"/>
+  <rect x="30.0" y="28" width="60" height="38" rx="6" fill="url(#aboutf)"/>
+  <path d="M36.0 28.5h48" stroke="#ffffff" stroke-opacity=".35"/>
+  <g transform="translate(60.00 47.00) scale(0.950)" fill="none" stroke="#0b1220" stroke-width="2.21" stroke-linecap="round" stroke-linejoin="round" color="#0b1220"><circle cx="0" cy="-3.2" r="3.4"/><path d="M-6.5 7.5a6.5 5.5 0 0 1 13 0"/></g>
+  <text x="60.0" y="96" text-anchor="middle" font-family="'Segoe UI Variable','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif" font-size="13" font-weight="600" fill="#e6edf3">About Me</text>
+</svg>
