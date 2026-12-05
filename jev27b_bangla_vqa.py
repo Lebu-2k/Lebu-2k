@@ -27,7 +27,7 @@
 
 # %%
 # ---- model ----
-JEV_DIR = None                    # None = auto-find the dir containing adapter_vllm/decision_head.json
+JEV_DIR = None                    # None = search /kaggle/input; or the model path shown under Input
 USE_JEV_ADAPTER = True            # False = plain Qwen base weights with the same prompt
 LOAD_IN_4BIT = True               # 27B bf16 is 52 GB; 4-bit ≈ 20 GB → fits 2×T4 (32 GB)
 COMPUTE_DTYPE = "auto"            # "auto" (bf16 if supported else fp16) | "float32" if fp16 gives NaN/inf
@@ -189,13 +189,27 @@ if PROMPT_LANG != "bn":
 # %% Load JEV-27B-VL (4-bit) + JEV adapter
 from transformers import AutoModelForImageTextToText, AutoProcessor, BitsAndBytesConfig
 
-if JEV_DIR is None:
-    head_file = next(INPUT.rglob("adapter_vllm/decision_head.json"), None)
-    if head_file is None:
-        raise RuntimeError("Attach the JEV-27B-VL model (see jev_prep_upload) or set JEV_DIR.")
-    JEV_DIR = head_file.parent.parent
-JEV_DIR = Path(JEV_DIR)
-print("JEV dir:", JEV_DIR)
+def find_jev():
+    """Locate the weights dir (config.json + safetensors index) and the adapter dir (decision_head.json)."""
+    root = Path(JEV_DIR) if JEV_DIR else INPUT
+    heads = list(root.rglob("decision_head.json"))
+    indexes = [c for c in root.rglob("config.json")  # the VL weights' config (not adapter/NLLB configs)
+               if "ForConditionalGeneration" in str(json.loads(c.read_text()).get("architectures"))
+               and json.loads(c.read_text()).get("model_type", "").startswith("qwen")]
+    if not heads or not indexes:
+        print("Could not find the JEV files. Attached under", INPUT, "(up to 4 levels):")
+        for depth in ("*", "*/*", "*/*/*", "*/*/*/*"):
+            for p in sorted(INPUT.glob(depth))[:40]:
+                print("  ", p)
+        raise RuntimeError("Attach your jev-27b-vl Kaggle Model (Add Input → Models → Your Work) "
+                           f"or set JEV_DIR. decision_head.json found: {len(heads)}, "
+                           f"model config.json found: {len(indexes)}")
+    return indexes[0].parent, heads[0].parent
+
+
+JEV_DIR, ADAPTER_DIR = find_jev()
+CALIB_FILE = next(JEV_DIR.rglob("calibration.json"), None) or next(ADAPTER_DIR.parent.rglob("calibration.json"))
+print("JEV weights:", JEV_DIR, "| adapter:", ADAPTER_DIR)
 
 processor = AutoProcessor.from_pretrained(JEV_DIR)
 processor.tokenizer.padding_side = "left"
@@ -251,8 +265,8 @@ def activate(names):
         p.requires_grad = False
 
 
-head = json.loads((JEV_DIR / "adapter_vllm" / "decision_head.json").read_text())
-temps = json.loads((JEV_DIR / "calibration.json").read_text())["per_kind"]
+head = json.loads((ADAPTER_DIR / "decision_head.json").read_text())
+temps = json.loads((CALIB_FILE).read_text())["per_kind"]
 lo = head["slots"]["ranges"]["choice"][0]
 assert head["slots"]["verbalizers"][lo:lo + 5] == list(LETTERS)
 LETTER_IDS = head["verbalizer_ids"][lo:lo + 5]
@@ -263,11 +277,11 @@ if not USE_JEV_ADAPTER:
     HEAD_BIAS.zero_()
 
 if USE_JEV_ADAPTER:
-    cfg = json.loads((JEV_DIR / "adapter_vllm" / "adapter_config.json").read_text())
+    cfg = json.loads((ADAPTER_DIR / "adapter_config.json").read_text())
     model = get_peft_model(model, LoraConfig(
         r=cfg["r"], lora_alpha=cfg["lora_alpha"], lora_dropout=0.0, bias="none",
         target_modules=rf"(.*language_model.*\.({LM_LINEARS})|lm_head)"), adapter_name="jev")
-    load_adapter_weights(model, JEV_DIR / "adapter_vllm" / "adapter_model.safetensors", "jev")
+    load_adapter_weights(model, ADAPTER_DIR / "adapter_model.safetensors", "jev")
     ACTIVE_ADAPTERS = ["jev"]
     activate(ACTIVE_ADAPTERS)
 model.eval()
