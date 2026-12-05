@@ -164,7 +164,7 @@ def translate_all(texts):
         batch = order[s:s + TRANSLATE_BATCH]
         enc = tok(batch, return_tensors="pt", padding=True, truncation=True, max_length=256).to(mt.device)
         with torch.inference_mode():
-            gen = mt.generate(**enc, forced_bos_token_id=eng, num_beams=3, max_new_tokens=192)
+            gen = mt.generate(**enc, forced_bos_token_id=eng, num_beams=3, max_length=256)
         out.update(zip(batch, tok.batch_decode(gen, skip_special_tokens=True)))
         if (s // TRANSLATE_BATCH) % 50 == 0:
             print(f"  {s + len(batch):,}/{len(order):,} ({time.monotonic() - started:.0f}s)", flush=True)
