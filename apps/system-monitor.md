@@ -7,7 +7,24 @@
 #### Sensor readings (text)
 
 <!-- monitor:start -->
-_Sensors offline: no sync has run yet._
+| sensor | reading |
+|---|---|
+| contributions, past year | 11 |
+| current streak | 1 days |
+| longest streak, past year | 1 days |
+| public repositories | 3 |
+| stars earned | 0 |
+| followers | 0 |
+
+| language | share of code |
+|---|---|
+| C | 46.5% |
+| Python | 31.7% |
+| C++ | 11.6% |
+| HTML | 8.7% |
+| Makefile | 1.6% |
+
+<sub>Last sync: 2026-12-05 (UTC), public data only.</sub>
 <!-- monitor:end -->
 
 <details>
