@@ -31,7 +31,8 @@ JEV_DIR = None                    # None = search /kaggle/input; or the model pa
 USE_JEV_ADAPTER = True            # False = plain Qwen base weights with the same prompt
 LOAD_IN_4BIT = True               # 27B bf16 is 52 GB; 4-bit ≈ 20 GB → fits 2×T4 (32 GB)
 COMPUTE_DTYPE = "auto"            # "auto" (bf16 if supported else fp16) | "float32" if fp16 gives NaN/inf
-GPU_HEADROOM_GIB = 3.0            # memory left free per GPU for activations
+GPU_HEADROOM_GIB = 1.5            # memory left free per GPU for activations
+CPU_OFFLOAD_GIB = 24              # anything that does not fit on the GPUs goes to CPU RAM (slower, but loads)
 
 # ---- translation ----
 PROMPT_LANG = "auto"              # "bn" | "bilingual" | "en" | "auto" (choose on validation)
@@ -158,6 +159,8 @@ def translate_all(texts):
     mt = AutoModelForSeq2SeqLM.from_pretrained(
         src, dtype=torch.float16 if HAS_CUDA else torch.float32).to("cuda" if HAS_CUDA else "cpu").eval()
     eng = tok.convert_tokens_to_ids("eng_Latn")
+    mt.generation_config.max_length = 256      # one length setting only (avoids the max_new_tokens warning)
+    mt.generation_config.max_new_tokens = None
     out, order = {}, sorted(texts, key=len)
     started = time.monotonic()
     for s in range(0, len(order), TRANSLATE_BATCH):
@@ -221,12 +224,28 @@ if HAS_CUDA:
     load_kwargs["max_memory"] = {
         i: f"{int(torch.cuda.get_device_properties(i).total_memory / 2**30 - GPU_HEADROOM_GIB)}GiB"
         for i in range(n_gpu)}
+    load_kwargs["max_memory"]["cpu"] = f"{CPU_OFFLOAD_GIB}GiB"
     if LOAD_IN_4BIT:
         load_kwargs["quantization_config"] = BitsAndBytesConfig(
             load_in_4bit=True, bnb_4bit_quant_type="nf4", bnb_4bit_use_double_quant=True,
-            bnb_4bit_compute_dtype=DTYPE, llm_int8_skip_modules=["visual", "lm_head"])
+            bnb_4bit_compute_dtype=DTYPE, llm_int8_skip_modules=["visual", "lm_head"],
+            llm_int8_enable_fp32_cpu_offload=True)
+print("Loading with", {k: v for k, v in load_kwargs.items() if k != "quantization_config"})
 started = time.monotonic()
-model = AutoModelForImageTextToText.from_pretrained(JEV_DIR, **load_kwargs)
+try:
+    model = AutoModelForImageTextToText.from_pretrained(JEV_DIR, **load_kwargs)
+except Exception as err:
+    print("\n*** MODEL LOADING FAILED — send this error. ***")
+    if HAS_CUDA:
+        for i in range(torch.cuda.device_count()):
+            print(f"  GPU{i}: {torch.cuda.memory_allocated(i) / 2**30:.1f} GiB allocated")
+    raise
+placement = defaultdict(int)
+for name, dev in getattr(model, "hf_device_map", {}).items():
+    placement[str(dev)] += 1
+print("Module placement:", dict(placement))
+if any(d in ("cpu", "disk") for d in placement):
+    print("NOTE: some layers are on CPU (not enough GPU memory) — this works but is slower.")
 model.config.use_cache = False
 print(f"Loaded model in {time.monotonic() - started:.0f}s, dtype {DTYPE}")
 if HAS_CUDA:
@@ -288,6 +307,8 @@ model.eval()
 FIRST_DEVICE = model.get_input_embeddings().weight.device
 
 # %% Prompting and scoring
+if "model" not in globals():
+    raise RuntimeError("The model was not loaded: scroll up to the 'Load JEV-27B-VL' cell and read its error.")
 IMG = "<|vision_start|><|image_pad|><|vision_end|>"
 
 
