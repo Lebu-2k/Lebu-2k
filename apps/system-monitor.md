@@ -18,14 +18,14 @@
 
 | language | share of code |
 |---|---|
-| Python | 39.3% |
-| Jupyter Notebook | 24.9% |
-| C | 24.4% |
-| C++ | 6.1% |
-| HTML | 4.6% |
+| Python | 40.2% |
+| Jupyter Notebook | 24.5% |
+| C | 24.0% |
+| C++ | 6.0% |
+| HTML | 4.5% |
 | Makefile | 0.8% |
 
-<sub>Last sync: 2026-12-07 (UTC), public data only.</sub>
+<sub>Last sync: 2026-12-08 (UTC), public data only.</sub>
 <!-- monitor:end -->
 
 <details>
