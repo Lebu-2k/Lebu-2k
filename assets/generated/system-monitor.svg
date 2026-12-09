@@ -43,31 +43,31 @@
 <text x="674" y="146" font-family="'Segoe UI Variable','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Languages</text>
 <text x="962" y="146" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#8b97ab">share of code</text>
 <clipPath id="bar"><rect x="674" y="168" width="288" height="8" rx="4"/></clipPath><g clip-path="url(#bar)">
-<rect x="674.0" y="168" width="113.9" height="8" fill="#338ced"/>
-<rect x="789.9" y="168" width="68.5" height="8" fill="#e76624"/>
-<rect x="860.3" y="168" width="67.2" height="8" fill="#00a888"/>
-<rect x="929.5" y="168" width="15.2" height="8" fill="#d28e05"/>
-<rect x="946.7" y="168" width="10.9" height="8" fill="#e24d8b"/>
-<rect x="959.6" y="168" width="2.4" height="8" fill="#0aac23"/>
+<rect x="674.0" y="168" width="117.1" height="8" fill="#338ced"/>
+<rect x="793.1" y="168" width="74.7" height="8" fill="#e76624"/>
+<rect x="869.8" y="168" width="60.7" height="8" fill="#00a888"/>
+<rect x="932.6" y="168" width="13.6" height="8" fill="#d28e05"/>
+<rect x="948.2" y="168" width="9.7" height="8" fill="#e24d8b"/>
+<rect x="959.9" y="168" width="2.1" height="8" fill="#0aac23"/>
 </g>
 <rect x="674" y="198" width="10" height="10" rx="3" fill="#338ced"/>
 <text x="694" y="208" font-family="'Segoe UI Variable','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif" font-size="13.5" fill="#e6edf3">Python</text>
-<text x="962" y="208" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#8b97ab">40.2%</text>
+<text x="962" y="208" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#8b97ab">41.3%</text>
 <rect x="674" y="225" width="10" height="10" rx="3" fill="#e76624"/>
 <text x="694" y="235" font-family="'Segoe UI Variable','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif" font-size="13.5" fill="#e6edf3">Jupyter Notebook</text>
-<text x="962" y="235" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#8b97ab">24.5%</text>
+<text x="962" y="235" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#8b97ab">26.6%</text>
 <rect x="674" y="252" width="10" height="10" rx="3" fill="#00a888"/>
 <text x="694" y="262" font-family="'Segoe UI Variable','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif" font-size="13.5" fill="#e6edf3">C</text>
-<text x="962" y="262" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#8b97ab">24.0%</text>
+<text x="962" y="262" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#8b97ab">21.8%</text>
 <rect x="674" y="279" width="10" height="10" rx="3" fill="#d28e05"/>
 <text x="694" y="289" font-family="'Segoe UI Variable','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif" font-size="13.5" fill="#e6edf3">C++</text>
-<text x="962" y="289" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#8b97ab">6.0%</text>
+<text x="962" y="289" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#8b97ab">5.4%</text>
 <rect x="674" y="306" width="10" height="10" rx="3" fill="#e24d8b"/>
 <text x="694" y="316" font-family="'Segoe UI Variable','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif" font-size="13.5" fill="#e6edf3">HTML</text>
-<text x="962" y="316" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#8b97ab">4.5%</text>
+<text x="962" y="316" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#8b97ab">4.1%</text>
 <rect x="674" y="333" width="10" height="10" rx="3" fill="#0aac23"/>
 <text x="694" y="343" font-family="'Segoe UI Variable','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif" font-size="13.5" fill="#e6edf3">Makefile</text>
-<text x="962" y="343" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#8b97ab">0.8%</text>
-<text x="980" y="404" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#56627a">synced 2026-12-08 · public activity only · source: GitHub GraphQL API</text>
+<text x="962" y="343" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#8b97ab">0.7%</text>
+<text x="980" y="404" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#56627a">synced 2026-12-09 · public activity only · source: GitHub GraphQL API</text>
 <text x="20" y="404" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#56627a">user: Lebu-2k</text>
 </svg>
