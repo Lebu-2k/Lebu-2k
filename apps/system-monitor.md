@@ -10,7 +10,7 @@
 | sensor | reading |
 |---|---|
 | contributions, past year | 13 |
-| current streak | 1 days |
+| current streak | 0 days |
 | longest streak, past year | 1 days |
 | public repositories | 3 |
 | stars earned | 0 |
@@ -19,13 +19,13 @@
 | language | share of code |
 |---|---|
 | Python | 44.7% |
-| Jupyter Notebook | 28.3% |
-| C | 18.4% |
-| C++ | 4.6% |
+| Jupyter Notebook | 28.6% |
+| C | 18.2% |
+| C++ | 4.5% |
 | HTML | 3.4% |
 | Makefile | 0.6% |
 
-<sub>Last sync: 2026-12-11 (UTC), public data only.</sub>
+<sub>Last sync: 2026-12-12 (UTC), public data only.</sub>
 <!-- monitor:end -->
 
 <details>
