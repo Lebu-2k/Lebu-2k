@@ -20,13 +20,13 @@
 |---|---|
 | Python | 43.3% |
 | Jupyter Notebook | 34.0% |
-| C | 15.4% |
+| C | 15.3% |
 | C++ | 3.8% |
 | HTML | 2.9% |
 | Makefile | 0.5% |
 | Other | 0.2% |
 
-<sub>Last sync: 2026-12-15 (UTC), public data only.</sub>
+<sub>Last sync: 2026-12-17 (UTC), public data only.</sub>
 <!-- monitor:end -->
 
 <details>
