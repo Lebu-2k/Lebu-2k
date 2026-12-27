@@ -26,7 +26,7 @@
 | Makefile | 0.5% |
 | Other | 0.2% |
 
-<sub>Last sync: 2026-12-20 (UTC), public data only.</sub>
+<sub>Last sync: 2026-12-27 (UTC), public data only.</sub>
 <!-- monitor:end -->
 
 <details>
